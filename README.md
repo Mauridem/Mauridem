@@ -19,8 +19,12 @@ For a showroom team, the resulting image gives the customer and the sales adviso
 
 I founded SRDN.STORE to bring Sardinian weaving techniques and motifs into contemporary interiors and clothing.
 
-**Design Your Rug** is a custom rug configurator I designed for the Shopify store. It guides customers through dimensions, materials and colours, then collects reference images and notes for a quote. A customer can start with an existing design, adapt it or commission a new one.
+[**Design Your Rug**](https://srdn.store/pages/design-your-rug) is a custom rug configurator I designed for the Shopify store. It guides customers through dimensions, materials and colours, then collects reference images and notes for a quote. A customer can start with an existing design, adapt it or commission a new one.
 
 ---
 
-**For textile brands and showrooms** · [Discuss a digital showroom or product configurator](mailto:info@srdn.store)
+## For textile brands and showrooms
+
+Would you like customers to preview your collection in their own rooms or request a quote for a custom piece?
+
+[Email me about your project](mailto:info@srdn.store?subject=Showroom%20or%20configurator%20enquiry%20via%20GitHub) with a link to your catalogue and one example of a decision your customers find difficult.
