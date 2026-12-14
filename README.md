@@ -2,6 +2,8 @@
 
 **Retail technology · Textile design · Sardinia, Italy**
 
+[LinkedIn](https://www.linkedin.com/in/mauriziodemelas/) · [TRAMATICA](https://tramatica.it/) · [SRDN.STORE](https://srdn.store/)
+
 I trained in textile design in Samugheo, Sardinia, and spent over a decade selling luxury products to international clients. My work starts with a question that comes up on the shop floor. *How can a customer picture a piece in their own home before it’s made?*
 
 ## [TRAMATICA](https://tramatica.it/) · AI textile showroom
